@@ -1,12 +1,22 @@
-const Contact = () =>{
-    return(
-        <>
-            <section id="contact" className="p-10 bg-gray-100">
-            <h2 className="text-3xl font-semibold mb-4">Contact Me</h2>
-            <p>Email: <b>sundaresh@example.com</b></p>
-            <p>LinkedIn: <a href="https://linkedin.com" className="text-blue-600">My Profile</a></p>
-            </section>
-        </>
-    )
+function Contact() {
+  return (
+    <section className="contact-section section-shell" id="contact">
+      <p className="eyebrow">03 / Your turn</p>
+      <div className="contact-content">
+        <h2>Have something good <span>in mind?</span></h2>
+        <p>
+          I&apos;m always up for a thoughtful conversation, a new idea, or a
+          chance to build something useful.
+        </p>
+        <a className="button button-light" href="mailto:sundaresh@example.com">
+          Get in touch <span aria-hidden="true">↗</span>
+        </a>
+        <span className="contact-email">sundaresh@example.com</span>
+      </div>
+      <span className="contact-spark contact-spark-one" aria-hidden="true">✳</span>
+      <span className="contact-spark contact-spark-two" aria-hidden="true">✳</span>
+    </section>
+  );
 }
-export default Contact
+
+export default Contact;
