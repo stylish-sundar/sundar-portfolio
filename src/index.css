@@ -2,6 +2,7 @@
   font-family: Inter, "Segoe UI", sans-serif;
   color: #20231f;
   background: #f7f7f2;
+  color-scheme: light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -12,6 +13,18 @@
   --color-paper: #f7f7f2;
   --color-accent: #bbef65;
   --color-line: #e4e6de;
+}
+
+:root[data-theme="dark"] {
+  color: #f1f3ec;
+  background: #141713;
+  color-scheme: dark;
+
+  --color-ink: #f1f3ec;
+  --color-muted: #a4a99d;
+  --color-paper: #141713;
+  --color-accent: #bbef65;
+  --color-line: #2b3028;
 }
 
 * {

@@ -11,7 +11,7 @@ function Contact() {
         <a className="button button-light" href="mailto:sundaresh@example.com">
           Get in touch <span aria-hidden="true">↗</span>
         </a>
-        <span className="contact-email">sundaresh@example.com</span>
+        <span className="contact-email">stylishsundar17@gmail.com</span>
       </div>
       <span className="contact-spark contact-spark-one" aria-hidden="true">✳</span>
       <span className="contact-spark contact-spark-two" aria-hidden="true">✳</span>
